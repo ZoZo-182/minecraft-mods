@@ -2,6 +2,3 @@
 build/
 out/
 run/
-.gradle
-build
-gradle
